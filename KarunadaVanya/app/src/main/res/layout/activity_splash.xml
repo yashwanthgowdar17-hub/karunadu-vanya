@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_deep"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tv_splash_emoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🐯"
+        android:textSize="96sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_splash_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Karunada-Vanya"
+        android:textColor="@color/leaf_bright"
+        android:textSize="32sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tv_splash_kannada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ಕರುನಾಡ ವನ್ಯ"
+        android:textColor="@color/mist"
+        android:textSize="20sp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_splash_tagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wildlife Pride of Karnataka"
+        android:textColor="@color/leaf_light"
+        android:textSize="13sp"
+        android:letterSpacing="0.15"
+        android:layout_marginTop="8dp"/>
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/leaf_bright"
+        android:layout_marginTop="48dp"/>
+
+</LinearLayout>

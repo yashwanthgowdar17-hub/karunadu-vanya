@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_deep">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Hero -->
+        <FrameLayout android:layout_width="match_parent" android:layout_height="220dp"
+            android:background="@color/forest_mid">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar_detail"
+                android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+                android:layout_gravity="top"
+                app:navigationIcon="@drawable/ic_back"
+                app:navigationIconTint="@color/white"
+                android:background="@android:color/transparent"/>
+
+            <TextView android:id="@+id/tv_detail_emoji"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="96sp"/>
+
+            <TextView android:id="@+id/tv_detail_status"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_margin="16dp" android:layout_marginTop="56dp"
+                android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"
+                android:background="@drawable/bg_badge_active"
+                android:paddingStart="10dp" android:paddingEnd="10dp"
+                android:paddingTop="4dp" android:paddingBottom="4dp"/>
+        </FrameLayout>
+
+        <!-- Body -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:id="@+id/tv_detail_name"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/white" android:textSize="30sp" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tv_detail_kannada"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/leaf_light" android:textSize="16sp" android:layout_marginTop="4dp"/>
+
+            <TextView android:id="@+id/tv_detail_scientific"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_dim" android:textSize="12sp"
+                android:textStyle="italic" android:layout_marginTop="2dp"/>
+
+            <!-- Stats Row -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="16dp">
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginEnd="6dp"
+                    app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:gravity="center" android:padding="12dp">
+                        <TextView android:id="@+id/tv_stat_weight"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textColor="@color/leaf_bright" android:textSize="16sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="WEIGHT" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="3dp" android:layout_marginEnd="3dp"
+                    app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:gravity="center" android:padding="12dp">
+                        <TextView android:id="@+id/tv_stat_lifespan"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textColor="@color/leaf_bright" android:textSize="16sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="LIFESPAN" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="6dp"
+                    app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:gravity="center" android:padding="12dp">
+                        <TextView android:id="@+id/tv_stat_population"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textColor="@color/leaf_bright" android:textSize="16sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="KA POPULATION" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ABOUT" android:textColor="@color/text_dim"
+                android:textSize="11sp" android:letterSpacing="0.15"
+                android:layout_marginTop="20dp" android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tv_detail_description"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ECOLOGICAL ROLE" android:textColor="@color/text_dim"
+                android:textSize="11sp" android:letterSpacing="0.15"
+                android:layout_marginTop="16dp" android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tv_detail_ecological"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="HABITAT" android:textColor="@color/text_dim"
+                android:textSize="11sp" android:letterSpacing="0.15"
+                android:layout_marginTop="16dp" android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tv_detail_habitat"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+
+            <!-- Fun Fact -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="#1A1500"
+                app:cardCornerRadius="12dp"
+                app:strokeColor="#40F4B942" app:strokeWidth="1dp">
+                <TextView android:id="@+id/tv_detail_funfact"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/tiger_gold" android:textSize="13sp"
+                    android:lineSpacingExtra="4dp" android:padding="14dp"
+                    android:textStyle="italic"/>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

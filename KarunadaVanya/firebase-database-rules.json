@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "alerts": {
+      ".read": true,
+      ".write": true,
+      "$alertId": {
+        ".validate": "newData.hasChildren(['animalType','location','timestamp','expiresAt'])"
+      }
+    }
+  }
+}

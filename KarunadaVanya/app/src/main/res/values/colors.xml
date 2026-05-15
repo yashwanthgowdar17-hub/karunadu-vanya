@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_deep">#0D1F0E</color>
+    <color name="forest_dark">#142B14</color>
+    <color name="forest_mid">#1E4020</color>
+    <color name="forest_moss">#2D5A30</color>
+    <color name="forest_canopy">#3D7A40</color>
+    <color name="leaf_bright">#5AAD5E</color>
+    <color name="leaf_light">#7FC882</color>
+    <color name="mist">#B8DEBA</color>
+    <color name="ivory">#F5F0E8</color>
+    <color name="cream">#FAF7F2</color>
+    <color name="alert_red">#C0392B</color>
+    <color name="alert_orange">#E67E22</color>
+    <color name="tiger_gold">#F4B942</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dim">#80FFFFFF</color>
+    <color name="card_bg">#1A3320</color>
+</resources>

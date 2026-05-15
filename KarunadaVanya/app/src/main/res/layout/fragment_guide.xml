@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_deep">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Co-existence Guide 🛡️" android:textColor="@color/white"
+            android:textSize="22sp" android:textStyle="bold"
+            android:layout_marginTop="24dp" android:layout_marginBottom="16dp"/>
+
+        <!-- Elephant Card -->
+        <com.google.android.material.card.MaterialCardView android:id="@+id/card_elephant_guide"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐘" android:textSize="32sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Elephant Enters Your Field" android:textColor="@color/white"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Tap to expand · 5 steps" android:textColor="@color/text_dim" android:textSize="11sp"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="›" android:textColor="@color/text_dim" android:textSize="20sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/steps_elephant"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp" android:paddingTop="0dp"
+                    android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="⚠️ NEVER stand between a mother and her calf!"
+                        android:textColor="#FF6B6B" android:textSize="12sp"
+                        android:background="#33C0392B" android:padding="10dp"
+                        android:layout_marginBottom="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="1. Stay Calm. Do not shout or make sudden movements.\n\n2. Move indoors or behind a solid structure immediately.\n\n3. Light torches. Elephants dislike bright light at night.\n\n4. Alert neighbors via the Alert tab immediately.\n\n5. Call Forest Dept: 1800-425-9911 (Toll Free, 24/7)"
+                        android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Leopard Card -->
+        <com.google.android.material.card.MaterialCardView android:id="@+id/card_leopard_guide"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐆" android:textSize="32sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Leopard Near Home" android:textColor="@color/white"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Tap to expand · 4 steps" android:textColor="@color/text_dim" android:textSize="11sp"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="›" android:textColor="@color/text_dim" android:textSize="20sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/steps_leopard"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp" android:paddingTop="0dp"
+                    android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="⚠️ NEVER run. Leopards instinctively chase running prey."
+                        android:textColor="#FF6B6B" android:textSize="12sp"
+                        android:background="#33C0392B" android:padding="10dp"
+                        android:layout_marginBottom="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="1. Maintain eye contact and slowly back away. Never turn your back.\n\n2. Look bigger — raise your arms, make yourself large.\n\n3. Secure children and cattle indoors first.\n\n4. Report via the Alert tab to notify Forest Department."
+                        android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Crop Card -->
+        <com.google.android.material.card.MaterialCardView android:id="@+id/card_crop_guide"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🌾" android:textSize="32sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Protecting Crops from Raids" android:textColor="@color/white"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Long-term solutions" android:textColor="@color/text_dim" android:textSize="11sp"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="›" android:textColor="@color/text_dim" android:textSize="20sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/steps_crop"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp" android:paddingTop="0dp"
+                    android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="1. Chili fences: Chili powder + grease on rope is a natural elephant deterrent.\n\n2. Beehive fences: Elephants fear bees. Beekeeping also earns income!\n\n3. Apply for compensation from Karnataka Forest Dept within 30 days with photos.\n\n4. Contact VFDC (Village Forest Development Committee) for free materials."
+                        android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Tiger Card -->
+        <com.google.android.material.card.MaterialCardView android:id="@+id/card_tiger_guide"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐅" android:textSize="32sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Tiger Track Spotted" android:textColor="@color/white"
+                            android:textSize="14sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Do not follow!" android:textColor="#FF6B6B" android:textSize="11sp"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="›" android:textColor="@color/text_dim" android:textSize="20sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/steps_tiger"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp" android:paddingTop="0dp"
+                    android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="1. DO NOT follow pug marks — a curious tiger may be watching.\n\n2. Inform the nearest Forest Guard immediately.\n\n3. Keep cattle inside after sunset in affected areas.\n\n4. Travel in groups at night near forest edges.\n\n5. Helpline: 1800-425-9911"
+                        android:textColor="@color/mist" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

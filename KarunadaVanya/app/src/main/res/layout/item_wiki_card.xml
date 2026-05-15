@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="@color/forest_dark"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@color/forest_mid">
+            <TextView
+                android:id="@+id/tv_wiki_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="48sp"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView android:id="@+id/tv_wiki_name"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/ivory" android:textSize="13sp" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tv_wiki_scientific"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_dim" android:textSize="10sp"
+                android:textStyle="italic" android:layout_marginTop="2dp"/>
+
+            <TextView android:id="@+id/tv_wiki_status"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/alert_orange" android:textSize="9sp"
+                android:textStyle="bold" android:layout_marginTop="6dp"
+                android:background="@drawable/bg_badge_status"
+                android:paddingStart="6dp" android:paddingEnd="6dp"
+                android:paddingTop="2dp" android:paddingBottom="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

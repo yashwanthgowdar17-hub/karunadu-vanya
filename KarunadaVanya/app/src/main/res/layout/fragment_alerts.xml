@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_deep"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:paddingTop="24dp"
+        android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Movement Alerts" android:textColor="@color/white" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tv_active_count"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Loading…" android:textColor="@color/alert_red" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🔴 Live" android:textColor="#FF6B6B"
+            android:background="@drawable/bg_badge_active" android:padding="6dp"
+            android:textSize="11sp"/>
+    </LinearLayout>
+
+    <ProgressBar android:id="@+id/progress_alerts"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:indeterminateTint="@color/leaf_bright"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <TextView android:id="@+id/tv_no_alerts"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="No active alerts right now.\nStay safe! 🌿"
+                android:textColor="@color/mist" android:textSize="14sp"
+                android:gravity="center" android:padding="32dp"
+                android:visibility="gone"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ACTIVE ALERTS" android:textColor="@color/leaf_light"
+                android:textSize="11sp" android:letterSpacing="0.15" android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_active_alerts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="EXPIRED (older than 6h)" android:textColor="@color/text_dim"
+                android:textSize="11sp" android:letterSpacing="0.15"
+                android:layout_marginTop="16dp" android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_expired_alerts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fab_report"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="📍 Report Sighting"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/alert_red"
+        app:iconTint="@color/white"/>
+
+</LinearLayout>

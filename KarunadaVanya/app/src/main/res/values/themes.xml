@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KarunadaVanya" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/leaf_bright</item>
+        <item name="colorPrimaryVariant">@color/forest_moss</item>
+        <item name="colorOnPrimary">@color/forest_deep</item>
+        <item name="colorSecondary">@color/tiger_gold</item>
+        <item name="colorOnSecondary">@color/forest_deep</item>
+        <item name="android:colorBackground">@color/forest_deep</item>
+        <item name="colorSurface">@color/forest_dark</item>
+        <item name="colorOnSurface">@color/ivory</item>
+        <item name="android:statusBarColor">@color/forest_deep</item>
+        <item name="android:navigationBarColor">@color/forest_deep</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.KarunadaVanya.Splash" parent="Theme.KarunadaVanya">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

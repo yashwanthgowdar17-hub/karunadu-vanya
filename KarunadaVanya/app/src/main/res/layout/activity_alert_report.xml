@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_deep">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="24dp" android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btn_back"
+                android:layout_width="40dp" android:layout_height="40dp"
+                android:text="←" android:textSize="20sp" android:textColor="@color/white"
+                android:gravity="center" android:layout_marginEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Report Sighting" android:textColor="@color/white"
+                    android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⏱️ Auto-expires in 6 hours" android:textColor="@color/text_dim" android:textSize="11sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SELECT ANIMAL" android:textColor="@color/leaf_light"
+            android:textSize="11sp" android:letterSpacing="0.15" android:layout_marginBottom="10dp"/>
+
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:columnCount="4" android:useDefaultMargins="true">
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/card_elephant"
+                android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp"
+                app:strokeColor="@color/alert_red" app:strokeWidth="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐘" android:textSize="28sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Elephant" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/card_leopard"
+                android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐆" android:textSize="28sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Leopard" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/card_tiger"
+                android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐅" android:textSize="28sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Tiger" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/card_boar"
+                android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="@color/forest_dark" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🐗" android:textSize="28sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Wild Boar" android:textColor="@color/text_dim" android:textSize="9sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="LOCATION *" android:textColor="@color/leaf_light"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginTop="16dp" android:layout_marginBottom="6dp"/>
+
+        <EditText android:id="@+id/et_location"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Village name, road, landmark…"
+            android:hintTextColor="@color/text_dim"
+            android:textColor="@color/white" android:textSize="14sp"
+            android:background="@drawable/bg_input"
+            android:padding="14dp" android:inputType="text"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DETAILS (optional)" android:textColor="@color/leaf_light"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginTop="12dp" android:layout_marginBottom="6dp"/>
+
+        <EditText android:id="@+id/et_description"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Number of animals, direction, behaviour…"
+            android:hintTextColor="@color/text_dim"
+            android:textColor="@color/white" android:textSize="14sp"
+            android:background="@drawable/bg_input"
+            android:padding="14dp" android:inputType="textMultiLine"
+            android:minLines="3" android:gravity="top"/>
+
+        <ProgressBar android:id="@+id/progress_submit"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+            android:indeterminateTint="@color/leaf_bright"
+            android:visibility="gone"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_submit_alert"
+            android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="20dp"
+            android:text="📡 Send Community Alert"
+            android:textSize="15sp" android:textColor="@color/white"
+            app:backgroundTint="@color/alert_red"
+            app:cornerRadius="14dp"/>
+
+    </LinearLayout>
+</ScrollView>
